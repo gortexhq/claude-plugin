@@ -1,0 +1,15 @@
+{
+  "description": "Gortex plugins for Claude Code: graph-based code intelligence served by a local daemon.",
+  "name": "gortex",
+  "owner": {
+    "email": "support@gortex.dev",
+    "name": "Andrey Kumanyaev"
+  },
+  "plugins": [
+    {
+      "description": "Graph-based code intelligence for Claude Code: MCP tools, workflow skills, sub-agents and hooks backed by the local Gortex daemon.",
+      "name": "gortex",
+      "source": "./plugins/gortex"
+    }
+  ]
+}
