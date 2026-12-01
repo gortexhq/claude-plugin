@@ -6,5 +6,5 @@
   "description": "Your AI's live map of your codebase — every call, dependency, and contract indexed across repositories and shared through a local daemon. Exposes 21 focused MCP tools for exploration, graph navigation, change safety, editing, refactoring, and review without flooding the agent with one schema per operation. Works with Claude Code and any MCP-aware client. Real AST parsing across 92 languages is deterministic and local-first, with confidence-tagged results and no LLM calls during indexing. Apache 2.0 licensed.",
   "homepage": "https://gortex.dev",
   "name": "gortex",
-  "version": "0a4a6b5"
+  "version": "0.64.12"
 }
