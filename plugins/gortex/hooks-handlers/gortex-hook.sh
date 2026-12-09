@@ -14,4 +14,6 @@ if ! command -v gortex >/dev/null 2>&1; then
   exit 0
 fi
 
-exec gortex hook "$@"
+# GORTEX_HOOK_PLUGIN lets gortex read the posture from GORTEX_HOOK_MODE;
+# hooks installed by `gortex install` ignore that variable.
+GORTEX_HOOK_PLUGIN=1 exec gortex hook "$@"
