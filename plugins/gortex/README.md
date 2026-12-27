@@ -29,11 +29,18 @@ claude plugin install gortex@gortex
 ```
 
 The plugin covers Claude Code's MCP server, workflow skills, sub-agents and
-hooks. Running `gortex install` and `gortex init` for Claude Code as well
-registers Gortex twice, which duplicates them. To avoid that, pass
-`--agents-skip claude-code` to both. This also skips the CLAUDE.md blocks and
-the per-repo community skills under `.claude/skills/generated/`, which the
-plugin does not provide.
+hooks. While it is enabled, `gortex install` and `gortex init` leave those to
+it and write only what a plugin cannot: the permission rule for the plugin's
+read-only tools, the CLAUDE.md blocks and the per-repo community skills under
+`.claude/skills/generated/`. `gortex doctor` reports a setup that registers
+Gortex twice.
+
+The hooks start `gortex` directly rather than through a shell, so on Windows they
+don't need Git Bash. This needs Claude Code 2.1.139 or newer: older versions run
+plain `gortex` instead of `gortex hook`, so the hooks do nothing and the help
+text ends up in the session. If `gortex` is not on PATH, Claude Code shows a hook
+error and carries on. Update the plugin and the binary together: an older binary
+ignores `GORTEX_HOOK_MODE` when a newer plugin starts it.
 
 ## Hook posture
 

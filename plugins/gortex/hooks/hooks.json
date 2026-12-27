@@ -5,7 +5,11 @@
       {
         "hooks": [
           {
-            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/gortex-hook.sh\"",
+            "args": [
+              "hook",
+              "claude-plugin"
+            ],
+            "command": "gortex",
             "statusMessage": "Watching for Gortex localization completion...",
             "timeout": 3,
             "type": "command"
@@ -18,7 +22,11 @@
       {
         "hooks": [
           {
-            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/gortex-hook.sh\"",
+            "args": [
+              "hook",
+              "claude-plugin"
+            ],
+            "command": "gortex",
             "statusMessage": "Enforcing Gortex graph access policy...",
             "timeout": 15,
             "type": "command"
@@ -31,7 +39,11 @@
       {
         "hooks": [
           {
-            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/gortex-hook.sh\"",
+            "args": [
+              "hook",
+              "claude-plugin"
+            ],
+            "command": "gortex",
             "statusMessage": "Loading Gortex graph orientation...",
             "timeout": 3,
             "type": "command"
@@ -43,7 +55,11 @@
       {
         "hooks": [
           {
-            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/gortex-hook.sh\"",
+            "args": [
+              "hook",
+              "claude-plugin"
+            ],
+            "command": "gortex",
             "statusMessage": "Running Gortex post-task diagnostics...",
             "timeout": 45,
             "type": "command"
@@ -55,7 +71,11 @@
       {
         "hooks": [
           {
-            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/gortex-hook.sh\"",
+            "args": [
+              "hook",
+              "claude-plugin"
+            ],
+            "command": "gortex",
             "statusMessage": "Starting an isolated Gortex subagent turn...",
             "timeout": 3,
             "type": "command"
@@ -67,7 +87,11 @@
       {
         "hooks": [
           {
-            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/gortex-hook.sh\"",
+            "args": [
+              "hook",
+              "claude-plugin"
+            ],
+            "command": "gortex",
             "statusMessage": "Clearing Gortex subagent turn state...",
             "timeout": 3,
             "type": "command"
@@ -79,7 +103,11 @@
       {
         "hooks": [
           {
-            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks-handlers/gortex-hook.sh\"",
+            "args": [
+              "hook",
+              "claude-plugin"
+            ],
+            "command": "gortex",
             "statusMessage": "Starting a fresh Gortex turn...",
             "timeout": 3,
             "type": "command"
